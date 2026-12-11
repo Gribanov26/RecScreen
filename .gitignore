@@ -1,0 +1,17 @@
+# артефакты сборки и загрузки библиотек
+build/*.zip
+build/*.nupkg
+build/naudio/
+build/naudio19/
+build/NAudio.Core/
+build/NAudio.Wasapi/
+build/NAudio.dll
+build/*.exe
+build/*.wav
+build/*.txt
+
+# временные и посторонние файлы
+*.log
+rec_err*.txt
+uchet_*.html
+Logger/
